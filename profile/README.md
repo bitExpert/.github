@@ -14,11 +14,11 @@ Once a year we organize [unKonf](https://www.unKonf.de) an unconference focussin
 
 Also, we love to share our thoughts and experiences in our [blog](https://blog.bitExpert.de). These are our latest blog posts:
 <!--- blog_start --->
+ - [Happy Birthday BitExpert blog!](https://blog.bitexpert.de/blog/happy_birthday_bitexpert_blog)
  - [OpenCode V2 upgrade](https://blog.bitexpert.de/blog/opencode_v2_upgrade)
  - [FrankenPHP & Caddy WAF](https://blog.bitexpert.de/blog/frankenphp_caddy_waf)
  - [PHPUGMRN 05/26 meetup (Symfony meetup)](https://blog.bitexpert.de/blog/phpugmrn_october_2026)
  - [Symfony Security Auditor](https://blog.bitexpert.de/blog/symfony_security_auditor)
- - [Hot reload with FrankenPHP](https://blog.bitexpert.de/blog/frankenphp_hot_reload)
 <!--- blog_end --->
 
 ## Contact us
