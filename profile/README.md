@@ -14,11 +14,11 @@ Once a year we organize [unKonf](https://www.unKonf.de) an unconference focussin
 
 Also, we love to share our thoughts and experiences in our [blog](https://blog.bitExpert.de). These are our latest blog posts:
 <!--- blog_start --->
+ - [Hello PHPBenelux 2027 Conference!](https://blog.bitexpert.de/blog/phpbenelux_2027)
  - [Warsaw calling - Symfony Con 2026](https://blog.bitexpert.de/blog/symfony_con_2026_warsaw)
  - [PHPUGFFM 05/26 meetup](https://blog.bitexpert.de/blog/phpugffm_meetup_november_2026)
  - [Announcing bitexpert/phpstan-sylius 0.4.0](https://blog.bitexpert.de/blog/phpstan_sylius_0_4_0)
  - [Happy Birthday BitExpert blog!](https://blog.bitexpert.de/blog/happy_birthday_bitexpert_blog)
- - [OpenCode V2 upgrade](https://blog.bitexpert.de/blog/opencode_v2_upgrade)
 <!--- blog_end --->
 
 ## Contact us
